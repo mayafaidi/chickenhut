@@ -36,3 +36,12 @@
   .side nav{flex-direction:row;flex-wrap:wrap;order:3;width:100%}
   .side .link{margin:0}.stats{grid-template-columns:1fr 1fr}.toolbar{grid-template-columns:1fr 1fr}.toolbar input{grid-column:1/-1}
 }
+[hidden] { display: none !important; }
+
+#pw {
+  position: relative;
+  z-index: 5;
+  pointer-events: auto !important;
+  -webkit-user-select: text !important;
+  user-select: text !important;
+}
