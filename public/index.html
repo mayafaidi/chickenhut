@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChickenHut | رأيك بهمنا</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="wrap">
+  <div class="brand"><i>🍗</i>Chicken<span>Hut</span></div>
+  <section class="card">
+    <h1>زبوننا رأيك بهمنا</h1>
+    <div class="stars" id="stars" role="radiogroup" aria-label="التقييم"></div>
+    <div class="label" id="label"></div>
+    <textarea id="comment" maxlength="1000" placeholder="اكتب ملاحظاتك أو اقتراحاتك أو تعليقك هنا (اختياري)"></textarea>
+    <div class="count"><span id="cnt">0</span>/1000</div>
+    <button class="btn block" id="send" disabled>إرسال التقييم</button>
+    <div class="msg" id="msg" role="status"></div>
+  </section>
+  <h2>آراء الزوّار</h2>
+  <div id="list"></div>
+  <div class="foot">ChickenHut © شكرا لمشاركتك رأيك</div>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

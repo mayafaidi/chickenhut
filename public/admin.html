@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>لوحة التحكم | ChickenHut</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+<div id="login" class="wrap" hidden>
+  <section class="card">
+    <h1>دخول المالك</h1>
+    <p class="sub">ChickenHut — لوحة التحكم الخاصة بزيون</p>
+    <input type="password" id="pw" placeholder="كلمة المرور" autocomplete="current-password">
+    <button class="btn block" id="go">دخول</button>
+    <div class="msg" id="lmsg"></div>
+  </section>
+</div>
+
+<div id="app" class="layout" hidden>
+  <aside class="side">
+    <div class="logo">🍗 ChickenHut<small style="display:block;font-size:.8rem;font-weight:400;color:#f0c9a4">لوحة تقييمات زيون</small></div>
+    <nav id="nav">
+      <button data-v="all" class="active">📋 كل التقييمات</button>
+      <button data-v="pending">🕓 بانتظار المراجعة</button>
+      <button data-v="public">🌐 المنشورة</button>
+      <button data-v="pinned">📌 المثبتة</button>
+      <button data-v="hidden">🙈 المخفية</button>
+    </nav>
+    <a class="link" href="/" target="_blank">عرض الموقع ↗</a>
+    <button class="link out" id="logout">تسجيل الخروج</button>
+  </aside>
+  <main class="main">
+    <section class="stats">
+      <div class="stat"><span>متوسط التقييم</span><b id="s-avg">–</b></div>
+      <div class="stat"><span>إجمالي التقييمات</span><b id="s-total">–</b></div>
+      <div class="stat"><span>التعليقات المكتوبة</span><b id="s-com">–</b></div>
+    </section>
+    <section class="card chart"><h3>توزيع التقييمات <small>(اضغط على عمود للتصفية)</small></h3><div id="chart"></div></section>
+    <section class="toolbar">
+      <input type="search" id="q" placeholder="🔍 ابحث في التعليقات">
+      <select id="rf"><option value="">كل النجوم</option><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select>
+      <select id="sort"><option value="newest">الأحدث</option><option value="oldest">الأقدم</option><option value="highest">الأعلى تقييما</option><option value="lowest">الأقل تقييما</option></select>
+    </section>
+    <div id="list"></div>
+  </main>
+</div>
+
+<div id="dlg" class="modal" hidden>
+  <div class="box"><p>هل أنت متأكد من الحذف نهائيا؟ لا يمكن التراجع.</p>
+    <div><button class="btn danger" id="yes">حذف</button> <button class="btn ghost" id="no">إلغاء</button></div></div>
+</div>
+<script src="/admin.js"></script>
+</body>
+</html>
