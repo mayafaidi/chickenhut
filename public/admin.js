@@ -17,7 +17,12 @@ $('go').onclick = async () => {
   try { await api('/login', { method: 'POST', body: JSON.stringify({ password: $('pw').value }) }); $('pw').value = ''; showApp(); }
   catch (e) { const m = $('lmsg'); m.className = 'msg err'; m.textContent = e.message; }
 };
-$('pw').onkeydown = e => e.key === 'Enter' && $('go').click();
+$('pw').addEventListener('keydown', e => {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    $('go').click();
+  }
+});
 $('logout').onclick = async () => { await api('/logout', { method: 'POST', body: '{}' }).catch(() => {}); showLogin(); };
 
 $('nav').onclick = e => {
