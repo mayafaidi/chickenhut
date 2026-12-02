@@ -39,9 +39,10 @@
 [hidden] { display: none !important; }
 
 #pw {
-  position: relative;
-  z-index: 5;
-  pointer-events: auto !important;
-  -webkit-user-select: text !important;
-  user-select: text !important;
+  color: #000 !important;
+  -webkit-text-fill-color: #000 !important;
+  background: #fff !important;
+  caret-color: #000;
+  text-align: left;
+  direction: ltr;
 }
